@@ -52,7 +52,7 @@ export default function Home() {
     const ball = {
       x: 0,
       y: 0,
-      radius: 27.5,
+      radius: 0.5,
       vx: 0,
       vy: 0,
       squishX: 1,
@@ -234,7 +234,7 @@ export default function Home() {
       // Create glowing gradient/shadow
       const glowIntensity = 0.4 + ball.glow * 0.6;
       ctx.shadowColor = `rgba(255, 255, 255, ${glowIntensity})`;
-      ctx.shadowBlur = 12 + ball.glow * 20;
+      ctx.shadowBlur = 0;
 
       ctx.fillStyle = "#ffffff";
       ctx.beginPath();
